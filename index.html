@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hayley Nofi</title>
+  <meta name="description" content="Hayley Nofi, PhD student in Astronomy and Astrophysics at Johns Hopkins University, studying the cosmic microwave background on large angular scales.">
+  <style>
+    :root {
+      --text: #1b2a3d;
+      --muted: #5a6b82;
+      --accent: #1f5fa8;
+      --accent-deep: #0f3460;
+      --rule: #cfdcee;
+      --bg: #f4f8fd;
+      --hero-from: #0b2545;
+      --hero-mid: #13315c;
+      --hero-to: #1f5fa8;
+      --hero-text: #ffffff;
+      --hero-muted: #c4d7f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #e3ebf6;
+        --muted: #9fb2cc;
+        --accent: #8cbcf2;
+        --accent-deep: #b5d3f7;
+        --rule: #22334d;
+        --bg: #0c1626;
+        --hero-from: #06101f;
+        --hero-mid: #0b2545;
+        --hero-to: #17457c;
+        --hero-muted: #a9c3e6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .hero {
+      background: linear-gradient(135deg, var(--hero-from) 0%, var(--hero-mid) 45%, var(--hero-to) 100%);
+      color: var(--hero-text);
+      padding: 64px 0 44px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600;
+      font-size: 2.6rem;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+    .tagline { color: var(--hero-muted); margin: 0 0 22px; font-size: 0.94rem; }
+    .nw { white-space: nowrap; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .links a {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--hero-text);
+      font-size: 0.92rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .links a:hover {
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+    main { padding: 16px 0 72px; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600;
+      font-size: 1.4rem;
+      color: var(--accent-deep);
+      margin: 44px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--rule);
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 48px;
+      height: 2px;
+      background: var(--accent);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul.pubs { padding-left: 1.1em; }
+    ul.pubs li { margin-bottom: 14px; }
+    ul.pubs li::marker { color: var(--accent); }
+    .me { font-weight: 600; color: var(--accent-deep); }
+    .small { color: var(--muted); font-size: 0.92rem; }
+    .hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .headshot {
+      width: 120px;
+      height: auto;
+      border-radius: 4px;
+      flex-shrink: 0;
+      border: 3px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+    @media (max-width: 560px) {
+      .hero-inner { flex-direction: column-reverse; align-items: flex-start; gap: 18px; }
+      .headshot { width: 100px; }
+    }
+  </style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <h1>Hayley Nofi</h1>
+      <p class="tagline"><span class="nw">PhD Student, Astronomy &amp; Astrophysics</span> · <span class="nw">Johns Hopkins University</span></p>
+      <ul class="links">
+        <li><a href="mailto:hnofi1@jh.edu">Email</a></li>
+        <li><a href="HN_CV_2026.pdf">CV</a></li>
+        <li><a href="https://scixplorer.org/search?p=1&amp;q=author%3A%22Hayley+Nofi%22&amp;sort=score+desc&amp;sort=date+desc&amp;d=astrophysics">ADS</a></li>
+        <li><a href="https://orcid.org/0000-0001-9694-1718">ORCID</a></li>
+        <li><a href="https://github.com/hnofi">GitHub</a></li>
+        <li><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Nofi%2C%20Hayley%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest">Zenodo</a></li>
+      </ul>
+    </div>
+    <img class="headshot" src="headshot.jpg" alt="Photo of Hayley Nofi">
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>About</h2>
+    <p>
+      I am a PhD student in Astronomy and Astrophysics at Johns Hopkins University,
+      working with Professor Charles Bennett. My research is in observational cosmology, with an
+      emphasis on data analysis and computational methods. I study the cosmic microwave
+      background (CMB) on the largest angular scales, where the signal carries
+      information about the early universe but is limited by foreground contamination
+      from our own Milky Way.
+    </p>
+    <p>
+      My work focuses on foreground cleaning of archival WMAP and Planck data. I have
+      produced nearly full-sky, foreground-cleaned CMB temperature maps, including the
+      Galactic plane, along with low-multipole angular power spectra and a likelihood
+      for cosmological parameter estimation. The maps and likelihood are
+      <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Nofi%2C%20Hayley%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest">publicly available</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <p class="small">The complete and current list is on <a href="https://scixplorer.org/search?p=1&amp;q=author%3A%22Hayley+Nofi%22&amp;sort=score+desc&amp;sort=date+desc&amp;d=astrophysics">ADS</a>.</p>
+    <ul class="pubs">
+      <li>
+        <span class="me">Nofi, H. C.</span>, Addison, G. E., Bennett, C. L., Herold, L., Weiland, J. L. (2026).
+        Nearly Full-Sky Low-Multipole Cosmic Microwave Background Temperature Anisotropy: I. Foreground Cleaned Maps.
+        <em>ApJ</em> 1005, 144. <a href="https://arxiv.org/abs/2509.03718">arXiv:2509.03718</a>
+      </li>
+      <li>
+        <span class="me">Nofi, H. C.</span>, Addison, G. E., Bennett, C. L., Herold, L., Weiland, J. L. (2026).
+        Nearly Full-Sky Low-Multipole Cosmic Microwave Background Temperature Anisotropy: II. Angular Power Spectra and Likelihood.
+        <em>ApJ</em> 1005, 145. <a href="https://arxiv.org/abs/2509.03719">arXiv:2509.03719</a>
+      </li>
+      <li>
+        Herold, L., Addison, G. E., Bennett, C. L., <span class="me">Nofi, H. C.</span>, Weiland, J. L. (2026).
+        Nearly Full-Sky Low-Multipole Cosmic Microwave Background Temperature Anisotropy: III. CMB Temperature Anomalies.
+        <em>ApJ</em> 1005, 146. <a href="https://arxiv.org/abs/2509.03720">arXiv:2509.03720</a>
+      </li>
+      <li>
+        Chuss, D. T., Hensley, B. S., Kogut, A. J., Guerra, J. A., <span class="me">Nofi, H. C.</span>, Siah, J. (2022).
+        Tracing PAH Emission in λ-Orionis Using COBE/DIRBE Data.
+        <em>ApJ</em> 940, 59. <a href="https://arxiv.org/abs/2208.09049">arXiv:2208.09049</a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Data &amp; Software</h2>
+    <ul class="pubs">
+      <li>
+        <strong>External Linear Combination (ELC) CMB Maps</strong>: publicly released
+        foreground-cleaned WMAP &amp; Planck CMB temperature maps.
+        <a href="https://doi.org/10.5281/zenodo.19709971">Zenodo</a>
+      </li>
+      <li>
+        <strong>Low-ℓ CMB Likelihood and Spectra</strong>: likelihood and supporting code
+        for cosmological parameter estimation with Cobaya.
+        <a href="https://doi.org/10.5281/zenodo.20012801">Zenodo</a>
+      </li>
+    </ul>
+  </section>
+
+</main>
+</body>
+</html>
